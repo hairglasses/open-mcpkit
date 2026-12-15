@@ -4,6 +4,8 @@
 [![Go](https://img.shields.io/badge/Go-1.24+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> **[DEPRECATED / SUPERSEDED]:** This repository is superseded by [`hairglasses-oss/mcpkit`](https://github.com/hairglasses-oss/mcpkit) (`oss-mcpkit`) and the active core MCP toolkit. Retained for archival reference only.
+
 Public-safe Go reference implementation for MCP-style server patterns: typed
 in-process tools, gateway dispatch, middleware chains, policy gates, response
 budgets, and dry-run execution boundaries.
